@@ -124,7 +124,8 @@ int main()
                              << ", Seats: "
                              << buses[i]->getPassengerCount()
                              << "/"
-                             << buses[i]->getMaxCapacity();
+                             << buses[i]->getMaxCapacity()
+                             << endl;
                     }
                     cout << "\nSelect Bus Number: ";
                     int busChoice;
