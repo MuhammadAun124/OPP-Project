@@ -13,5 +13,5 @@ public:
     double getBalance() const;
     bool canBoard(int currentDate) const override;
     void recordRide() override;
-};
+}; 
 #endif

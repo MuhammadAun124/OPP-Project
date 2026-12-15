@@ -8,7 +8,7 @@ private:
     Shuttle* shuttles[10];
     int shuttleCount;
     bool isInService(Shuttle& shuttle) const;
-    
+
 public:
     ServiceCoordinator();
     bool addShuttle(Shuttle& shuttle);
@@ -17,5 +17,5 @@ public:
         Shuttle& shuttle,
         int currentDate
     );
-};
+}; 
 #endif

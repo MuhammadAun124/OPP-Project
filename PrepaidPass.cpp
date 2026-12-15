@@ -11,7 +11,7 @@ void PrepaidPass::addMoney(double amount)
     if (amount > 0)
     {
         balance = balance + amount;
-    }
+    } 
 }
 double PrepaidPass::getBalance() const
 {

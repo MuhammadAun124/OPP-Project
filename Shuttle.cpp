@@ -11,7 +11,7 @@ Shuttle::Shuttle(int id, const char* name, int capacity)
         i++;
     }
     shuttleName[i] = '\0';
-}
+} 
 int Shuttle::getMaxCapacity() const
 {
     return maxCapacity;

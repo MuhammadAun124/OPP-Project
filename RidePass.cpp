@@ -11,7 +11,7 @@ RidePass::RidePass(int id, bool active, int sID, const char* name)
         i++;
     }
     studentName[i] = '\0';
-}
+} 
 int RidePass::getPassID() const
 {
     return passID;

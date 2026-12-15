@@ -8,7 +8,7 @@ bool ServiceCoordinator::addShuttle(Shuttle& shuttle)
     if (shuttleCount >= 10)
     {
         return false;
-    }
+    } 
     if (isInService(shuttle))
     {
         return false;

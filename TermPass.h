@@ -10,5 +10,5 @@ public:
              const char* name, int expiry);
     bool canBoard(int currentDate) const override;
     void recordRide() override;
-};
+}; 
 #endif

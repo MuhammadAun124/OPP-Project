@@ -16,5 +16,5 @@ ShuttleProject/
 │
 ├── ServiceCoordinator.h
 ├── ServiceCoordinator.cpp
-│
+│ 
 └── main.cpp

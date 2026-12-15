@@ -135,7 +135,6 @@ int main()
                         continue;
                     }
                     Shuttle& selectedBus = *buses[busChoice - 1];
-
                     cout << "\nBoarding Request:" << endl;
                     cout << "Student: " << pass->getStudentName() << endl;
                     cout << "Bus: " << selectedBus.getShuttleName() << endl;

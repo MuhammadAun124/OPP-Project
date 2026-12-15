@@ -12,7 +12,7 @@ bool TermPass::canBoard(int currentDate) const
         return true;
     }
     return false;
-}
+} 
 void TermPass::recordRide()
 {
 }

@@ -7,7 +7,7 @@ protected:
     bool isActive;
     int studentID;
     char studentName[50];
-public:
+public: 
     RidePass(int id, bool active, int sID, const char* name);
     int getPassID() const;
     int getStudentID() const;
