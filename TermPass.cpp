@@ -1,6 +1,7 @@
 #include "TermPass.h"
-TermPass::TermPass(int id, bool active, int expiry)
-    : RidePass(id, active)
+TermPass::TermPass(int id, bool active, int sID,
+                   const char* name, int expiry)
+    : RidePass(id, active, sID, name)
 {
     expirationDate = expiry;
 }

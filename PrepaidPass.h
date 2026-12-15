@@ -7,10 +7,11 @@ private:
     double balance;
     double rideCost;
 public:
-    double getBalance() const;
-    PrepaidPass(int id, bool active, double bal, double cost);
+    PrepaidPass(int id, bool active, int sID,
+                const char* name, double bal, double cost);
     void addMoney(double amount);
-    bool canBoard(int currentDate) const;
-    void recordRide();
+    double getBalance() const;
+    bool canBoard(int currentDate) const override;
+    void recordRide() override;
 };
 #endif

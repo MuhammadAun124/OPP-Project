@@ -48,7 +48,8 @@ bool ServiceCoordinator::requestBoarding(
         return false;
     }
     if (shuttle.addPassenger())
-    {        pass.recordRide();
+    {
+        pass.recordRide();
         return true;
     }
     return false;

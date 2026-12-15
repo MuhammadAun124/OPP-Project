@@ -6,8 +6,9 @@ class TermPass : public RidePass
 private:
     int expirationDate;
 public:
-    TermPass(int id, bool active, int expiry);
-    bool canBoard(int currentDate) const;
-    void recordRide();
+    TermPass(int id, bool active, int sID,
+             const char* name, int expiry);
+    bool canBoard(int currentDate) const override;
+    void recordRide() override;
 };
 #endif

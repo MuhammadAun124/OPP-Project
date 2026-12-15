@@ -1,13 +1,10 @@
 #include "PrepaidPass.h"
-PrepaidPass::PrepaidPass(int id, bool active, double bal, double cost)
-    : RidePass(id, active)
+PrepaidPass::PrepaidPass(int id, bool active, int sID,
+                         const char* name, double bal, double cost)
+    : RidePass(id, active, sID, name)
 {
     balance = bal;
     rideCost = cost;
-}
-double PrepaidPass::getBalance() const
-{
-    return balance;
 }
 void PrepaidPass::addMoney(double amount)
 {
@@ -16,18 +13,21 @@ void PrepaidPass::addMoney(double amount)
         balance = balance + amount;
     }
 }
+double PrepaidPass::getBalance() const
+{
+    return balance;
+}
 bool PrepaidPass::canBoard(int currentDate) const
 {
     if (isActive && balance >= rideCost)
     {
         return true;
     }
-
     return false;
 }
 void PrepaidPass::recordRide()
 {
-    if (balance >= rideCost && isActive)
+    if (isActive && balance >= rideCost)
     {
         balance = balance - rideCost;
     }
